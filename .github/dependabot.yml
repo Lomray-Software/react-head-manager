@@ -33,6 +33,9 @@ updates:
         update-types: ['version-update:semver-major']
       - dependency-name: '@types/react-dom'
         update-types: ['version-update:semver-major']
+      # The parser oracle test pins the html-react-parser 5 output the server parser reproduces.
+      - dependency-name: html-react-parser
+        update-types: ['version-update:semver-major']
 
   # Workflows pin actions by commit, so Dependabot keeps the pins current.
   - package-ecosystem: github-actions
