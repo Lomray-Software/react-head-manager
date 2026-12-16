@@ -158,7 +158,7 @@ describe('DOM client head snapshot', () => {
       lang: 'fr',
       className: 'theme-dark',
       'data-x': 'root',
-      style: { marginTop: '2px', lineHeight: '1.5', '--accent': 'teal', WebkitLineClamp: '2' },
+      style: { marginTop: '2px', lineHeight: '1.5', '--accent': 'teal', WebkitTextStrokeWidth: '1px' },
     });
     expect(manager.readProps(document.body)).to.deep.equal({
       className: 'page',
